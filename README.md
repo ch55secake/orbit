@@ -255,7 +255,7 @@ make build
 make lint
 ```
 
-The shared release workflow automatically publishes a semantic-versioned
+The shared Conflux workflow automatically publishes a semantic-versioned
 release on pushes to `main` and can also be started manually from GitHub
 Actions. It selects the next patch version, starting at `v1.0.0` when no
 release exists.
